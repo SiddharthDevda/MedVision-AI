@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.github/modernize/.runtime/
+data/
+uploads/
+*.dcm
